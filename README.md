@@ -2,6 +2,7 @@
 
 # 🛡️ SentinelGuard AI — Open-Source LLM Firewall & Security Guardrail
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Render_Deployment-551bbb?style=for-the-badge&logo=render&logoColor=white)](https://sentinelguard-ai-krwf.onrender.com)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![OWASP](https://img.shields.io/badge/OWASP-LLM_Top_10-red?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 [![Cybersecurity](https://img.shields.io/badge/Security-AI_Guardrails-blue?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/patel1234-bit)
@@ -9,9 +10,16 @@
 
 A lightweight, zero-latency security gateway and firewall for Large Language Model (LLM) applications to detect prompt injections, prevent jailbreaks, and redact sensitive PII/API secrets.
 
-[Architecture](#-architecture) • [Features](#-key-features) • [Quick Start](#-quick-start) • [Integration Guide](#-python-integration-example) • [OWASP Coverage](#-owasp-llm-top-10-mitigation)
+[🚀 Live Demo](https://sentinelguard-ai-krwf.onrender.com) • [Architecture](#-architecture) • [Features](#-key-features) • [Quick Start](#-quick-start) • [Integration Guide](#-python-integration-example) • [OWASP Coverage](#-owasp-llm-top-10-mitigation)
 
 </div>
+
+---
+
+## 🚀 Live Web Demo
+
+Test the live interactive firewall & prompt injection scanner directly in your browser:  
+👉 **[Launch SentinelGuard AI on Render](https://sentinelguard-ai-krwf.onrender.com)**
 
 ---
 
@@ -54,7 +62,7 @@ flowchart LR
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Quick Start (Local Setup)
 
 ### 1. Clone the repository
 ```bash
@@ -73,10 +81,11 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Run the interactive security scanner CLI
+### 3. Run the interactive web dashboard
 ```bash
-python main.py
+python app.py
 ```
+Open **`http://localhost:5000`** in your browser.
 
 ---
 
